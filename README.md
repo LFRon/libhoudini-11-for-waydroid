@@ -1,2 +1,2 @@
-# libhoudini-11-for-waydroid
-Libhoudini translator for Waydroid Android 11
+# libhoudini-13-for-waydroid
+Libhoudini translator for Waydroid Android 13
